@@ -1,0 +1,12 @@
+# IntelliJ
+.idea/
+
+# Build folders
+target/
+bin/
+out/
+build/
+dist/
+
+
+
